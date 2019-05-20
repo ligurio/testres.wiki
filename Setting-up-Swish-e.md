@@ -1,6 +1,6 @@
 ## Setting up Swish-e
 
-ELK (ElasticSearch, LogStash, Kibana) is a popular stack of application for log analyzing. But for personal use it is huge. As an alternative it is more convenient to use more lightweight like [```elsa```](https://github.com/mcholste/elsa) based on Sphinx or [Swish-e](https://www.esa.org/tiee/search/html/install.html). Both applications parse documents and store index in database. But by default only text formats are supported. We can extent support for binary test report formats (like ```SubUnit v2```) with using ```testres```.
+ELK (ElasticSearch, LogStash, Kibana) is a popular stack of applications for log analyzing. But for personal use it is huge. As an alternative it is more convenient to use more lightweight like [```elsa```](https://github.com/mcholste/elsa) based on Sphinx or [Swish-e](https://www.esa.org/tiee/search/html/install.html). Both applications parse documents and store index in database. But by default only text formats are supported. We can extent support for binary test report formats (like ```SubUnit v2```) with using ```testres```.
 
 ```
 $ cd $HOME/logs/
