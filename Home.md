@@ -1,6 +1,6 @@
 # testres
 
-testres is a standalone service used for storing and analyzing test data.
+```testres``` is a standalone service used for storing and analyzing test data.
 
 See [Everything you need to know about software test report formats](https://gist.github.com/ligurio/5e972552c8b0d4f4b5e109564cbfe764)
 
