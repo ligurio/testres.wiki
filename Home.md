@@ -29,7 +29,7 @@ exec src/testres -s samples/
 
 ## Setting up Swish-e
 
-Log search with [Swish-e](https://www.esa.org/tiee/search/html/install.html) with parsing binary test report formats.
+ELK (ElasticSearch, LogStash, Kibana) is a popular stack of application for log analyzing. But for personal use it is huge. As an alternative it is more convenient to use more lightweight like [```elsa```](https://github.com/mcholste/elsa) based on Sphinx or [Swish-e](https://www.esa.org/tiee/search/html/install.html). Both applications parse documents and store index in database. But by default only text formats are supported. We can extent support for binary test report formats (like ```SubUnit v2```) with using ```testres```.
 
 ```
 $ cd $HOME/logs/
@@ -44,7 +44,7 @@ $ cat << EOF > thttpd.conf
 host=127.0.0.1
 port=8080
 user=sergeyb
-dir=/home/sergeyb/source/snippets/testres/swish/
+dir=/home/sergeyb/logs/
 cgipat=*
 EOF
 $
@@ -53,13 +53,13 @@ $
 - ```swish.conf```
 ```
 $ cat << EOF > swish.conf
-IndexDir "/home/sergeyb/avocado/job-results/"
+IndexDir "/home/sergeyb/logs/"
 IndexOnly .log .tap .xml .subunit
 DefaultContents HTML*
 StoreDescription HTML*  200000
 MetaNames swishdocpath swishtitle
 MetaNames automatic
-ReplaceRules remove "/home/sergeyb/avocado"
+ReplaceRules remove "/home/sergeyb/logs"
 Filefilter  ".subunit"  "testres -s %p"
 Filefilter  ".xml"     "testres -s %p"
 EOF
