@@ -1,0 +1,33 @@
+### Load testing
+
+- ```ab -k -c 100 -n 1000 https://127.0.0.1:8080/testres.cgi?index```
+- [siege](https://github.com/JoeDog/siege) (see [example](https://chromium.googlesource.com/infra/infra/+/master/appengine/monorail/benchmark/search-urls.txt)):
+
+```
+# This is a bunch of URLs that can be hit to measure performance.
+# Use 'make siege' to run it.
+# Or 'siege -c 4 -f search-urls.txt'
+#
+# Use one of these lines to choose the server and project.
+INDEX_PAGE=https://127.0.0.1:8080/testres.cgi
+${INDEX_PAGE}
+${INDEX_PAGE}
+${INDEX_PAGE}
+${INDEX_PAGE}
+${INDEX_PAGE}
+${INDEX_PAGE}?show=2735fdac869d39938f6c993db754a57e6b3b80
+${INDEX_PAGE}q=teardown
+```
+
+### Fuzz testing
+
+```
+$ mkdir build
+$ cd build
+$ cmake .. -DCMAKE_C_COMPILER=afl-gcc
+$ make
+$ ..
+$ mkdir AFL_IN AFL_OUT
+$ cp ../samples/*-min.* AFL_IN
+$ AFL_USE_MSAN=1 AFL_USE_ASAN=1 AFL_EXIT_WHEN_DONE=1 afl-fuzz -i AFL_IN -o AFL_OUT -- ../bin/testres -s @@
+```
