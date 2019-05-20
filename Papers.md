@@ -1,0 +1,36 @@
+- Everything you need to know about software test report formats: [Russian](https://dou.ua/lenta/articles/software-test-formats/), [English](https://gist.github.com/ligurio/5e972552c8b0d4f4b5e109564cbfe764) ```formats```
+- [Visualizing Regression Test Results](https://128.8.127.5/cmsc734/images/8/88/Visualization-of-test-results.pdf)  ```visualization```
+- [Visualization of Large-Scale Application Testing
+Results](http://www.bjmc.lu.lv/fileadmin/user_upload/lu_portal/projekti/bjmc/Contents/4_1_4_Opmanis1.pdf)  ```visualization```
+- [Improving testing with 
+visual analytics](http://fileadmin.cs.lth.se/cs/Personal/Emelie_Engstrom/Papers/Visual_analytics_submit.pdf)  ```visualization```
+- [An Empirical Analysis of Flaky Tests](http://mir.cs.illinois.edu/~qluo2/fse14LuoHEM.pdf) ```flaky```
+- THEO: [The Art of Testing Less without Sacrificing Quality](https://www.microsoft.com/en-us/research/wp-content/uploads/2015/05/The-Art-of-Testing-Less-without-Sacrificing-Quality.pdf) ```testcase management``` ```tool```
+- [Test Flakiness @Google Predicting & Preempting Flakes](https://docs.google.com/presentation/d/1iVf-TogkdoIcvs8OpRMMWx76s9Zk4_f0JJ-e1sZIxog/edit#slide=id.p659) ```flaky```
+- [Taming Google-Scale Continuous Testing](https://static.googleusercontent.com/media/research.google.com/en//pubs/archive/45861.pdf)
+- https://kselftest.wiki.kernel.org/standardize_the_test_output ```formats```
+- [TAP is Great Except When It’s Not](https://www.reddit.com/r/perl/comments/5pbv22/tap_is_great_except_when_its_not/)  ```formats```
+- [История формата Test Anything Protocol](https://testanything.org/history.html)  ```formats```
+- [XML vs TAP](http://archive.oreilly.com/pub/post/xml_versus_tap.html)  ```formats```
+- [История формата xUnit](http://c2.com/cgi/wiki?TenYearsOfTestDrivenDevelopment)  ```formats```
+- [Обсуждение на StackOverflow спецификации формата JUnit XML](https://stackoverflow.com/questions/4922867/junit-xml-format-specification-that-hudson-supports)  ```formats```
+- [SubUnit vs JUnit](http://www.tech-foo.net/making-the-most-of-subunit.html)  ```formats```
+- Software Engineering Radio [Episode 167: The History of JUnit and the Future of Testing with Kent Beck](http://www.se-radio.net/2010/09/episode-167-the-history-of-junit-and-the-future-of-testing-with-kent-beck/)  ```formats```
+- [What We Learned about Continuous Integration from Analyzing 2+ Million Travis Builds](https://blog.travis-ci.com/2016-07-28-what-we-learned-from-analyzing-2-million-travis-builds/)  ```formats```
+- "[Первую версию JUnit написали в самолете во время перелёта из Цюриха в Атланту в 1997 году](https://martinfowler.com/bliki/Xunit.html)"  ```formats```
+- [Time to revise the subunit protocol](https://rbtcollins.wordpress.com/2013/02/14/time-to-revise-the-subunit-protocol/)  ```formats```
+- [A comparison of TAP (Test Anything Protocol) and SubUnit](http://kinoshita.eti.br/2011/06/04/a-comparison-of-tap-test-anything-protocol-and-subunit/)  ```formats```
+- [Making the most of Subunit](http://www.tech-foo.net/making-the-most-of-subunit.html) (JUnit format problems)  ```formats```
+- [Unit-test output formats — a state of affairs](https://blog.ilias.xyz/unit-test-output-formats-a-state-of-affairs-5734b4c8e577) (TAP format problems)  ```formats```
+- [Cinderella 'TAP The lazy evaluation sisters of TAP::Parser'](https://tapper.github.io/Tapper/docs/yapc_eu_2009_cinderella_tap.pdf)  ```formats```
+- https://elinux.org/Test_Result_Codes ```formats```
+- [A Better Way of Reporting Performance Test Results](https://www.stickyminds.com/article/better-way-reporting-performance-test-results)
+- [Did The Script Pass? Automation Results Might Be Non-Boolean Too!](https://responsibleautomation.wordpress.com/2018/11/11/did-the-script-pass-automation-results-might-be-non-boolean-too/)
+- [Using TF-IDF to Determine Word Relevance in Document Queries](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.121.1424&rep=rep1&type=pdf) ```mining```
+- [Как заставить Машинное Обучение разбирать отчеты автотестов](https://www.youtube.com/watch?v=eK-WcgXhGPI&list=WL&index=53&t=0s) ```mining```
+- [Applications of Machine Learning in Software Testing](https://pdfs.semanticscholar.org/presentation/dfcc/8d17d8fd229113451743ea548a423cd4e89f.pdf) ```mining```
+- [How I Learned to Stop Worrying and Love My Automatic Monitoring Systems](http://crm114.sourceforge.net/docs/CRM114_Revealed_20061010.pdf) ```mining```
+- [Anomaly Detection in CI logs](https://blogs.rdoproject.org/2017/11/anomaly-detection-in-ci-logs/) ```mining```
+- [Amalgamation of Automated Testing and Data Mining:  A Novel Approach  in Software Testing](http://ijcsi.org/papers/IJCSI-8-5-2-195-199.pdf) ```mining```
+- [Data mining tools in support of software testing](http://web.cs.elte.hu/blobs/diplomamunkak/bsc_matelem/2017/benko_beatrix.pdf) ```mining```
+- [Using Data Mining For Automated Software Testing](https://pdfs.semanticscholar.org/9f3e/a666a323f6965c5ac679df4bafb629671bb5.pdf) ```mining```
