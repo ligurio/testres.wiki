@@ -14,9 +14,10 @@ ${INDEX_PAGE}
 ${INDEX_PAGE}
 ${INDEX_PAGE}
 ${INDEX_PAGE}
-${INDEX_PAGE}
+${INDEX_PAGE}?show=c70544f32aeda4749ec75e71aaa3e3cc4ac0
 ${INDEX_PAGE}?show=2735fdac869d39938f6c993db754a57e6b3b80
 ${INDEX_PAGE}q=teardown
+${INDEX_PAGE}q=init
 ```
 
 ### Fuzz testing
