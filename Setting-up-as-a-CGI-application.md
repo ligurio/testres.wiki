@@ -1,4 +1,4 @@
-## Setting up CGI application
+## Setting up as a CGI application
 
 ### thttpd
 
