@@ -15,7 +15,7 @@ cgipat=*.cgi
 #!/bin/sh
 
 PWD=$(pwd)
-exec src/testres -s samples/
+exec src/testres -s $PWD/samples/
 ```
 
 ### OpenBSD httpd
