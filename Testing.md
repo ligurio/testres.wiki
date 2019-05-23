@@ -32,3 +32,7 @@ $ mkdir AFL_IN AFL_OUT
 $ cp ../samples/*-min.* AFL_IN
 $ AFL_USE_MSAN=1 AFL_USE_ASAN=1 AFL_EXIT_WHEN_DONE=1 afl-fuzz -i AFL_IN -o AFL_OUT -- ../bin/testres -s @@
 ```
+
+### HTML Tidy
+
+http://www.html-tidy.org/
