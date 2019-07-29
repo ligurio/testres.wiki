@@ -24,6 +24,7 @@
 
 ### Microsoft
 
+- [DeFlaker: Automatically Detecting Flaky Tests](https://www.jonbell.net/icse18-deflaker.pdf)
 - [Winning with Flaky Test Automation](http://uploads.pnsqc.org/2016/papers/12.WinningWithFlakyTestAutomation.pdf)
 - [Eliminating Flaky Tests](https://docs.microsoft.com/en-us/azure/devops/learn/devops-at-microsoft/eliminating-flaky-tests)
 
