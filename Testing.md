@@ -36,3 +36,8 @@ $ AFL_USE_MSAN=1 AFL_USE_ASAN=1 AFL_EXIT_WHEN_DONE=1 afl-fuzz -i AFL_IN -o AFL_O
 ### HTML Tidy
 
 http://www.html-tidy.org/
+
+### Parsers
+
+* [Test data in tap4j](https://github.com/tupilabs/tap4j/tree/master/tap4j/src/test/resources/org/tap4j/consumer)
+* test-results-samples.tgz
