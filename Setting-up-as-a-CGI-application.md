@@ -2,7 +2,7 @@
 
 ### thttpd
 
-- ```thttpd.conf```:
+- Config: ```thttpd.conf```:
 ```
 host=127.0.0.1
 port=8080
@@ -10,7 +10,7 @@ user=sergeyb
 dir=/home/sergeyb/backup_sdb/testres
 cgipat=*.cgi
 ```
-- ```testres.cgi```:
+- Config: ```testres.cgi```:
 ```shell
 #!/bin/sh
 
@@ -18,9 +18,11 @@ PWD=$(pwd)
 exec src/testres -s $PWD/samples/
 ```
 
+- Run: `$ thttpd -C thttpd.conf -p 8080 -c *.cgi -d .`
+
 ### OpenBSD httpd
 
-- ```httpd.conf```
+- Config: ```httpd.conf```
 
 ```
 ```
