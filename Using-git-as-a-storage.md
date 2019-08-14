@@ -6,15 +6,25 @@
 
 First define the test that you would like to run; for example,
 
-    git test add "make -j8 && make test"
+`$ git test add "make -j8 && make test"`
 
 The string that you specify can be an arbitrary command; it is run with `sh -c`. Its exit code should be 0 if the test passes, or nonzero if it fails. The test definition is stored in your Git config.
 
 By default, `git test run` tests `HEAD`:
 
-    git test run
+`$ git test run`
 
 Point `tesres` to a Git-directory with test results:
 
-    testres -s GIT_DIRECTORY
-```
+`$ testres -s GIT_DIRECTORY`
+
+## Who else supports GIT as a storage
+
+- `test results` [testres](https://github.com/ligurio/testres)
+- `code review` [Gerrit](https://gerrit.googlesource.com/plugins/reviewnotes/%2B/master/src/main/resources/Documentation/refs-notes-review.md)
+- `code review` [git-appraise](https://github.com/google/git-appraise) - the code review data is stored in [git-notes](https://git-scm.com/docs/git-notes).
+- `code review` [git-appraise-web](https://github.com/google/git-appraise-web)
+- `code review` [git-appraise-eclipse](https://github.com/google/git-appraise-eclipse)
+- `code review` [google-git-notes-publisher-plugin](https://github.com/jenkinsci/google-git-notes-publisher-plugin)
+- ~~[GitHub](https://github.blog/2010-08-25-git-notes-display/)~~ - show notes
+- [Gitea 1.9.0+](https://blog.gitea.io/2019/07/gitea-1.9.0-is-released/) - show notes
