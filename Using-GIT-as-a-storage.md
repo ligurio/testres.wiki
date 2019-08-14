@@ -23,8 +23,7 @@ Point `tesres` to a Git-directory with test results:
 - `test results` [git-testres](https://github.com/ligurio/testres)
 - `test results` [git-test](https://github.com/mhagger/git-test)
 - `bug tracking` [git-bug](https://github.com/MichaelMure/git-bug)
-- `code review` [Gerrit]
-(https://gerrit.googlesource.com/plugins/reviewnotes/%2B/master/src/main/resources/Documentation/refs-notes-review.md)
+- `code review` [Gerrit](https://gerrit.googlesource.com/plugins/reviewnotes/%2B/master/src/main/resources/Documentation/refs-notes-review.md)
 - `code review` [git-appraise](https://github.com/google/git-appraise) - the code review data is stored in [git-notes](https://git-scm.com/docs/git-notes).
 - `code review` [git-appraise-web](https://github.com/google/git-appraise-web)
 - `code review` [git-appraise-eclipse](https://github.com/google/git-appraise-eclipse)
