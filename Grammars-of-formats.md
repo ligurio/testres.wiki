@@ -68,7 +68,9 @@ PartType ::= "Content-Type: type/sub-type(;parameter=value,parameter=value)"
 
 ### JUnit
 
-[source](https://llg.cubic.org/docs/junit/)
+- [Jenkins JUnit](https://github.com/junit-team/junit5/blob/master/platform-tests/src/test/resources/jenkins-junit.xsd)
+- [xUnit.net v2 XML Format](https://xunit.net/docs/format-xml-v2)
+- [Source](https://llg.cubic.org/docs/junit/)
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
