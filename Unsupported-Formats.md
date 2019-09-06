@@ -1,0 +1,15 @@
+- Chromium [The JSON Test Results Format](https://chromium.googlesource.com/chromium/src/+/master/docs/testing/json_test_results_format.md)
+- TeamCity: [Specification](https://www.jetbrains.com/help/teamcity/build-script-interaction-with-teamcity.html), [Samples](https://github.com/2tvenom/go-test-teamcity/tree/master/testdata/output)
+- [DejaGnu](https://www.gnu.org/software/dejagnu/manual/Summary-log-file.html#Summary-log-file)
+- Microsoft Test (.TRX) ([converter](https://github.com/avinash8526/Murgi))
+- HP QuickTest Professional
+- IBM Rational Functional Tester
+- Gallio Test Report
+- Parasoft C/C++ test
+- Ranorex
+- [TAPOUT](https://rubyworks.github.io/tapout/)
+- [GTester XML Format](https://wiki.gnome.org/Projects/GLib/GTester) ([convert to JUnit](http://www.unethicalblogger.com/2009/06/18/using-glibs-gtester-results-in-hudson.html))
+- [Universal test output](https://github.com/universal-test-output)
+- [taskotron](https://pagure.io/taskotron/resultyaml/tree/master)
+- [KernelCI JSON schema](https://api.kernelci.org/schema-test-set.html)
+- CTest (CMake) [Specification](https://cmake.org/cmake/help/latest/manual/ctest.1.html#show-as-json-object-model)
