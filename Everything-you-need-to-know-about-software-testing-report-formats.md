@@ -41,6 +41,8 @@ pycurl doesn't check the protocol version
 xUnit is the collective name for several unit testing frameworks that derive their structure and functionality from Smalltalk's SUnit. SUnit, designed by Kent Beck in 1998, was written in a highly structured object-oriented style, which lent easily to contemporary languages such as Java and C#. Following its introduction in Smalltalk the framework was ported to Java by Kent Beck and Erich Gamma and gained wide popularity, eventually gaining ground in the majority of programming languages in current use. The names of many of these frameworks are a variation on "SUnit", usually replacing the "S" with the first letter (or letters) in the name of their intended language ("JUnit" for Java, "RUnit" for R etc.). These frameworks and their common architecture are collectively known as "xUnit". 
 
 Specification:
+  - [PHPUnit](https://phpunit.readthedocs.io/en/8.0/configuration.html#logging)
+  - [NUnit](https://github.com/nunit/docs/wiki/Test-Result-XML-Format)
   - [xUnit.net v1 XML Format](https://xunit.net/docs/format-xml-v1)
   - [xUnit.net v2 XML Format](https://xunit.net/docs/format-xml-v2)
   - https://github.com/windyroad/JUnit-Schema
