@@ -8,6 +8,7 @@
 - `Go` https://github.com/dgryski/go-rebucket
 - `C` compare traces in re2 https://github.com/radare/radare2/blob/master/libr/util/diff.c#L162
 - `Go` Bucket and triage on-disk crashes https://github.com/bnagy/crashwalk
+- `Go` https://github.com/google/syzkaller/blob/master/pkg/report/linux.go
 - https://github.com/naturalness/partycrasher
 - `Python` [Another crash analysis and triage tool for American Fuzzy Lop (AFL) results](https://github.com/floyd-fuh/afl-crash-analyzer) 
 
