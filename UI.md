@@ -12,7 +12,9 @@
   - [subunit2sql-graph](https://docs.openstack.org/subunit2sql/latest/cli/graph.html)
   - Chromium Dashboard https://www.chromium.org/developers/testing/flakiness-dashboard
   - Apple XCode https://developer.apple.com/library/content/documentation/DeveloperTools/Conceptual/testing_with_xcode/chapters/05-running_tests.html
-  - MS TFS https://docs.microsoft.com/en-us/vsts/manual-test/getting-started/track-test-status
+  - MS TFS
+    - [create test results chart](https://docs.microsoft.com/en-us/vsts/manual-test/getting-started/track-test-status)
+    - [review test results](https://docs.microsoft.com/ru-ru/azure/devops/pipelines/test/review-continuous-test-results-after-build)
   - TestRail http://docs.gurock.com/testrail-integration/dashboards-introduction
   - Overload https://overload.yandex.net/39467
   - JMeter Dashboard https://jmeter.apache.org/usermanual/generating-dashboard.html
