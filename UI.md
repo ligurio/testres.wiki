@@ -16,6 +16,9 @@
   - MS TFS
     - [create test results chart](https://docs.microsoft.com/en-us/vsts/manual-test/getting-started/track-test-status)
     - [review test results](https://docs.microsoft.com/ru-ru/azure/devops/pipelines/test/review-continuous-test-results-after-build)
+    - https://docs.microsoft.com/en-us/azure/devops/report/dashboards/configure-test-results-trend?view=azure-devops
+    - https://docs.microsoft.com/en-us/azure/devops/pipelines/test/test-analytics?view=azure-devops
+    - https://docs.microsoft.com/en-us/azure/devops/test/track-test-status?view=azure-devops
   - TestRail http://docs.gurock.com/testrail-integration/dashboards-introduction
   - Overload https://overload.yandex.net/39467
   - JMeter Dashboard https://jmeter.apache.org/usermanual/generating-dashboard.html
