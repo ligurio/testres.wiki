@@ -29,7 +29,6 @@
      - https://l4x.org/k/?byvernew
      - https://kernelci.org/
      - [syzkaller dashboard](https://syzkaller.appspot.com/upstream)
-  - Слайды со скриншотами https://bronevichok.ru/trash/frog-slides.pdf
   - OpenBSD http://bluhm.genua.de/regress/results/regress.html
   - Piglit https://people.freedesktop.org/~nh/piglit/results/all/index.html
   - BuildBot https://taskotron.fedoraproject.org/taskmaster/waterfall
