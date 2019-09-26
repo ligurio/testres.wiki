@@ -25,7 +25,10 @@
 - Opensource software:
   - Rust https://perf.rust-lang.org/
   - tbot (embedded) http://xeidos.ddns.net/tbot/id_189/html_log.html
-  - Linux Kernel: https://l4x.org/k/?byvernew
+  - Linux Kernel
+     - https://l4x.org/k/?byvernew
+     - https://kernelci.org/
+     - [syzkaller dashboard](https://syzkaller.appspot.com/upstream)
   - Слайды со скриншотами https://bronevichok.ru/trash/frog-slides.pdf
   - OpenBSD http://bluhm.genua.de/regress/results/regress.html
   - Piglit https://people.freedesktop.org/~nh/piglit/results/all/index.html
@@ -47,7 +50,6 @@
   - OpenStack (subunit2graph) https://docs.openstack.org/subunit2sql/latest/cli/graph.html#subunit2sql-graph
   - Chromium https://test-results.appspot.com/
   - Buildbot http://toolchain.lug-owl.de/buildbot/
-  - Linux Kernel https://kernelci.org/
   - Linaro QA reports https://qa-reports.linaro.org/
   - OpenStack Rally http://artifacts.opnfv.org/logs/functest/huawei-us-deploy-vm-1/brahmaputra/2016-02-16_13-26-56/brahmaputra/rally/opnfv-neutron.html#/NeutronNetworks.create_and_list_routers/overview
   - Hydra https://hydra.nixos.org/jobset/gnu/datamash-master/evals
@@ -58,4 +60,3 @@
   - Intel GFX https://intel-gfx-ci.01.org/cibuglog/index.html
   - Web Platform Tests: [wpt.fyi](https://wpt.fyi/) and [source code](https://github.com/web-platform-tests/wpt.fyi)
   - Kubernetes https://k8s-testgrid.appspot.com/, https://storage.googleapis.com/k8s-gubernator/triage/index.html
-  - [syzkaller dashboard](https://syzkaller.appspot.com/upstream)
