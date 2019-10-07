@@ -59,3 +59,4 @@
   - Intel GFX https://intel-gfx-ci.01.org/cibuglog/index.html
   - Web Platform Tests: [wpt.fyi](https://wpt.fyi/) and [source code](https://github.com/web-platform-tests/wpt.fyi)
   - Kubernetes https://k8s-testgrid.appspot.com/, https://storage.googleapis.com/k8s-gubernator/triage/index.html
+  - QT https://testresults.qt.io
