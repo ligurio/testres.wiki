@@ -45,3 +45,5 @@ http://www.html-tidy.org/
 - Grammar-based generation of test data using [Hypothesis](https://hypothesis.readthedocs.io/en/latest/extras.html#hypothesis-lark):
   - https://github.com/ligurio/grammars/blob/master/testanything.lark
   - https://github.com/ligurio/grammars/blob/master/subunit_v1.lark
+- `xmllint xunit.xml`
+- `xmllint --schema xunit.xsd xunit.xml --noout`
