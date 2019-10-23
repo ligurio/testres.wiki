@@ -8,8 +8,12 @@
 - Parasoft C/C++ test
 - Ranorex
 - [TAPOUT](https://rubyworks.github.io/tapout/) - [TAP Y J Specification](https://github.com/rubyworks/tapout/wiki/TAP-Y-J-Specification)
-- [GTester XML Format](https://wiki.gnome.org/Projects/GLib/GTester) ([convert to JUnit](http://www.unethicalblogger.com/2009/06/18/using-glibs-gtester-results-in-hudson.html))
 - [Universal test output](https://github.com/universal-test-output)
-- [taskotron](https://pagure.io/taskotron/resultyaml/tree/master)
-- [KernelCI JSON schema](https://api.kernelci.org/schema-test-set.html)
-- CTest (CMake) [Specification](https://cmake.org/cmake/help/latest/manual/ctest.1.html#show-as-json-object-model)
+- XML
+  - [GTester XML Format](https://wiki.gnome.org/Projects/GLib/GTester) ([convert to JUnit](http://www.unethicalblogger.com/2009/06/18/using-glibs-gtester-results-in-hudson.html))
+- YAML
+  - [Taskotron](https://pagure.io/taskotron/resultyaml/tree/master)
+- JSON:
+  - CMake [`ctest`](https://cmake.org/cmake/help/latest/manual/ctest.1.html#show-as-json-object-model)
+  - Go [`go test`](https://github.com/golang/proposal/blob/master/design/2981-go-test-json.md) (JSON)
+  - [KernelCI JSON schema](https://api.kernelci.org/schema-test-set.html)
