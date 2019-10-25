@@ -1,7 +1,9 @@
 - Chromium [The JSON Test Results Format](https://chromium.googlesource.com/chromium/src/+/master/docs/testing/json_test_results_format.md)
 - TeamCity: [Specification](https://www.jetbrains.com/help/teamcity/build-script-interaction-with-teamcity.html), [Samples](https://github.com/2tvenom/go-test-teamcity/tree/master/testdata/output)
 - [DejaGnu](https://www.gnu.org/software/dejagnu/manual/Summary-log-file.html#Summary-log-file)
-- Microsoft Test (.TRX) ([converter](https://github.com/avinash8526/Murgi))
+- Microsoft Test (.TRX)
+  - ([converter](https://github.com/avinash8526/Murgi))
+  - https://github.com/bmancini55/node-trx
 - HP QuickTest Professional
 - IBM Rational Functional Tester
 - Gallio Test Report
