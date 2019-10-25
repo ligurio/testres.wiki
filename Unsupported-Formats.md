@@ -14,6 +14,6 @@
 - YAML
   - [Taskotron](https://pagure.io/taskotron/resultyaml/tree/master)
 - JSON:
-  - CMake [`ctest`](https://cmake.org/cmake/help/latest/manual/ctest.1.html#show-as-json-object-model)
+  - CMake [`ctest`](https://cmake.org/cmake/help/latest/manual/ctest.1.html#show-as-json-object-model) ([CUnit2Junit](https://github.com/zanata/zanata-tests/blob/master/scripts/CTest2JUnit.xsl))
   - Go [`go test`](https://github.com/golang/proposal/blob/master/design/2981-go-test-json.md) (JSON)
   - [KernelCI JSON schema](https://api.kernelci.org/schema-test-set.html)
