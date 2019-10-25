@@ -45,6 +45,7 @@ Specification:
   - [NUnit](https://github.com/nunit/docs/wiki/Test-Result-XML-Format)
   - [xUnit.net v1 XML Format](https://xunit.net/docs/format-xml-v1)
   - [xUnit.net v2 XML Format](https://xunit.net/docs/format-xml-v2)
+  - https://llg.cubic.org/docs/junit/
   - https://github.com/windyroad/JUnit-Schema
   - https://github.com/junit-team/junit5/blob/master/platform-tests/src/test/resources/jenkins-junit.xsd
   - http://help.catchsoftware.com/display/ET/JUnit+Format
