@@ -9,7 +9,6 @@
 - [Using GIT as a storage](Using-GIT-as-a-storage)
 - [Everything you need to know about software testing report formats](Everything-you-need-to-know-about-software-testing-report-formats)
 - [Search query language](Search-query-language)
-- [Web-based User Interface](Web-based%20User%20Interface) (WIP)
 
 **Internals**
 - [Testing](Testing)
