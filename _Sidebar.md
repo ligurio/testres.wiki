@@ -1,5 +1,3 @@
-**[Wiki index](index)**
-
 **[FAQs](FAQs)** (WIP)
 
 **User Guide**
