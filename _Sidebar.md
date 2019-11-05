@@ -1,7 +1,7 @@
 **[FAQs](FAQs)** (WIP)
 
 **User Guide**
-- [Introduction](Introduction) (WIP)
+- [Introduction](Introduction)
 - [Setting up as a CGI application](Setting-up-as-a-CGI-application)
 - [Setting up as a filter in a Swish-e](Setting-up-as-a-filter-in-a-Swish-e)
 - [Using GIT as a storage](Using-GIT-as-a-storage)
