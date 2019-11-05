@@ -24,7 +24,8 @@ Point `tesres` to a Git-directory with test results:
 - `test results` [git-test](https://github.com/mhagger/git-test)
 - `bug tracking` [git-bug](https://github.com/MichaelMure/git-bug)
 - `code review` [Gerrit](https://gerrit.googlesource.com/plugins/reviewnotes/%2B/master/src/main/resources/Documentation/refs-notes-review.md) - the code review data is stored in git-notes.
-- `code review` [git-appraise](https://github.com/google/git-appraise) - the code review data is stored in [git-notes](https://git-scm.com/docs/git-notes).
+- `code review` [git-appraise](https://github.com/google/git-appraise) - the code review data is stored in [git-notes](https://git-scm.com/docs/git-notes) ([schema](https://github.com/google/git-appraise/tree/master/schema))
+- `continuous integration` https://lore.kernel.org/workflows/CACT4Y+YSC5zkJNy2U7YyZM_FV2XO1aFQDjoUgm5ifAUNxvYu9g@mail.gmail.com/T/#u
 - `code review` [git-appraise-web](https://github.com/google/git-appraise-web)
 - `code review` [git-appraise-eclipse](https://github.com/google/git-appraise-eclipse)
 - `code review` [google-git-notes-publisher-plugin](https://github.com/jenkinsci/google-git-notes-publisher-plugin)
