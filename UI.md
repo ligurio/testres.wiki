@@ -3,6 +3,7 @@
 ### Console UI
 
 - testrepository https://wiki.openstack.org/wiki/Testr
+- subunit2sql ([Subunit2SQL: Tracking Individual Test Results in OpenStack's CI System](https://www.youtube.com/watch?v=rGyDlExOs94))
 
 ### Web UI
 
