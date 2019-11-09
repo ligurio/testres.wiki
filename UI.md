@@ -3,7 +3,9 @@
 ### Console UI
 
 - testrepository https://wiki.openstack.org/wiki/Testr
-- subunit2sql ([Subunit2SQL: Tracking Individual Test Results in OpenStack's CI System](https://www.youtube.com/watch?v=rGyDlExOs94))
+- OpenStack (subunit2graph)
+  - ([Subunit2SQL: Tracking Individual Test Results in OpenStack's CI System](https://www.youtube.com/watch?v=rGyDlExOs94))
+  - https://docs.openstack.org/subunit2sql/latest/cli/graph.html#subunit2sql-graph
 
 ### Web UI
 
@@ -11,7 +13,9 @@
   - Parallels https://habrahabr.ru/post/204292/ [скриншот](https://hsto.org/getpro/habr/post_images/a00/2b1/d7c/a002b1d7cd103ffa7e591c2c3fb90545.png)
   - KL Dashboard
   - [StackViz](http://git.openstack.org/cgit/openstack/stackviz/) https://www.slideshare.net/masayukiigawa/openstack-upstreamci (slides 21, 22, 23)
-  - Chromium Dashboard https://www.chromium.org/developers/testing/flakiness-dashboard
+  - Chromium
+    - https://www.chromium.org/developers/testing/flakiness-dashboard
+    - Chromium https://test-results.appspot.com/
   - Apple XCode https://developer.apple.com/library/content/documentation/DeveloperTools/Conceptual/testing_with_xcode/chapters/05-running_tests.html
   - MS TFS
     - [create test results chart](https://docs.microsoft.com/en-us/vsts/manual-test/getting-started/track-test-status)
@@ -46,8 +50,6 @@
     - https://releng.netbsd.org/test-results.html
   - LTP ([source](https://github.com/linux-test-project/ltp/tree/master/pan/cgi)) http://www.lineo.co.jp/ltp/linux-4.3-results/result.html
   - LibVirt https://berrange.fedorapeople.org/libvirt-tck/results/libvirt-tck-f10-fixed.html
-  - OpenStack (subunit2graph) https://docs.openstack.org/subunit2sql/latest/cli/graph.html#subunit2sql-graph
-  - Chromium https://test-results.appspot.com/
   - Buildbot http://toolchain.lug-owl.de/buildbot/
   - Linaro QA reports https://qa-reports.linaro.org/
   - OpenStack Rally http://artifacts.opnfv.org/logs/functest/huawei-us-deploy-vm-1/brahmaputra/2016-02-16_13-26-56/brahmaputra/rally/opnfv-neutron.html#/NeutronNetworks.create_and_list_routers/overview
