@@ -1,22 +1,7 @@
-### Chromium
-
-- [Chromium Flakiness Dashboard HOWTO](https://www.chromium.org/developers/testing/flakiness-dashboard)
-
-### Allure
-
-- https://docs.qameta.io/allure/#_flaky_tests:
-
-> In real life not all of your tests are stable and always green or always red.
-> A test might start to "blink"  i.e. it fails from time-to-time without any obvious reason.
-> You could disable such a test, that is a trivial solution.
-> However what if you do not want to do that? Say you would like to get more details on possible
-> reasons or the test is so critical that even being flaky it provides helpful information?
-> You have an option >now to mark such tests in a special way, so the resulting report
-> will clearly show them as unstable.
-
 ### Google
 
-- Sebastian Elbaum, Andrew Mclaughlin, and John Penix, "The Google Dataset of Testing Results", https://code.google.com/p/google-shared-dataset-of-test-suite-results, 2014.
+- [Chromium Flakiness Dashboard HOWTO](https://www.chromium.org/developers/testing/flakiness-dashboard)
+- [Flaky Tests at Google and How We Mitigate Them](https://testing.googleblog.com/2016/05/flaky-tests-at-google-and-how-we.html)
 - [Advances in Continuous Integration Testing @Google](https://storage.googleapis.com/pub-tools-public-publication-data/pdf/f8c51ece11389278d51fb5b96fd5570b60bd8ada.pdf)
 - [Flaky Tests at Google and How We Mitigate Them](https://testing.googleblog.com/2016/05/flaky-tests-at-google-and-how-we.html)
 - [Who Broke the Build? Automatically Identifying Changes That Induce Test Failures In Continuous Integration at Google Scale](https://ai.google/research/pubs/pub45794)
@@ -43,6 +28,18 @@
 > To determine whether a test is flaky, we rerun it on a commit where it has passed before.
 > The test is quarantined if it flaps from passing to failing across multiple hosts.
 > To deal with environmental failures, the test is rerun on the latest stable commit.
+
+### Allure
+
+- https://docs.qameta.io/allure/#_flaky_tests:
+
+> In real life not all of your tests are stable and always green or always red.
+> A test might start to "blink"  i.e. it fails from time-to-time without any obvious reason.
+> You could disable such a test, that is a trivial solution.
+> However what if you do not want to do that? Say you would like to get more details on possible
+> reasons or the test is so critical that even being flaky it provides helpful information?
+> You have an option >now to mark such tests in a special way, so the resulting report
+> will clearly show them as unstable.
 
 ----
 
