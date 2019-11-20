@@ -13,6 +13,7 @@
   - Parallels https://habrahabr.ru/post/204292/ [скриншот](https://hsto.org/getpro/habr/post_images/a00/2b1/d7c/a002b1d7cd103ffa7e591c2c3fb90545.png)
   - KL Dashboard
   - [StackViz](http://git.openstack.org/cgit/openstack/stackviz/) https://www.slideshare.net/masayukiigawa/openstack-upstreamci (slides 21, 22, 23)
+  - [Odeneye](https://labs.spotify.com/2019/11/18/test-flakiness-methods-for-identifying-and-dealing-with-flaky-tests/)
   - Chromium
     - https://www.chromium.org/developers/testing/flakiness-dashboard
     - Chromium https://test-results.appspot.com/
