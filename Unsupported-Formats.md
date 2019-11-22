@@ -1,5 +1,8 @@
-- Chromium [The JSON Test Results Format](https://chromium.googlesource.com/chromium/src/+/master/docs/testing/json_test_results_format.md)
-- TeamCity: [Specification](https://www.jetbrains.com/help/teamcity/build-script-interaction-with-teamcity.html), [Samples](https://github.com/2tvenom/go-test-teamcity/tree/master/testdata/output)
+- Allure ([XSD Schema](https://github.com/allure-framework/allure1/blob/master/allure-model/src/main/resources/allure.xsd))
+- TeamCity: [Specification](https://www.jetbrains.com/help/teamcity/build-script-interaction-with-teamcity.html)
+  - [Samples](https://github.com/2tvenom/go-test-teamcity/tree/master/testdata/output)
+  - https://github.com/ankurcha/cucumber_teamcity/
+  - https://github.com/kevinrood/teamcity_formatter
 - [DejaGnu](https://www.gnu.org/software/dejagnu/manual/Summary-log-file.html#Summary-log-file)
 - Microsoft Test (.TRX)
   - https://github.com/avinash8526/Murgi
@@ -16,6 +19,7 @@
 - YAML
   - [Taskotron](https://pagure.io/taskotron/resultyaml/tree/master)
 - JSON:
+  - Chromium [The JSON Test Results Format](https://chromium.googlesource.com/chromium/src/+/master/docs/testing/json_test_results_format.md)
   - CMake [`ctest`](https://cmake.org/cmake/help/latest/manual/ctest.1.html#show-as-json-object-model) ([CUnit2Junit](https://github.com/zanata/zanata-tests/blob/master/scripts/CTest2JUnit.xsl))
   - Go [`go test`](https://github.com/golang/proposal/blob/master/design/2981-go-test-json.md) (JSON)
   - [KernelCI JSON schema](https://api.kernelci.org/schema-test-set.html)
