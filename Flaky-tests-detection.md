@@ -1,3 +1,27 @@
+- https://arxiv.org/pdf/1907.01466.pdf
+- https://semaphoreci.com/blog/2017/04/20/flaky-tests.html
+
+### Борьба с flaky
+
+- отделение от других тестов
+  - разметка в коде теста (Allure)
+  - добавление в базу flaky тестов (Google, Chromium, [Azure DevOps](https://docs.microsoft.com/en-us/azure/devops/pipelines/test/flaky-test-management?view=azure-devops))
+  - карантин (исключение теста из тестирования и заведение бага на разработчика тестов)
+- переписывание кода теста (например на более низком уровне)
+- исправление кода теста
+- удаление теста
+
+### Выявление flaky тестов
+
+- перезапуск упавших тестов (поддержка в rspec, pytest, Jenkins, Azure Pipelines и много где ещё)
+- Split up test suites
+It can be common to split a single test suite into two, such as unit vs integration, and only use the unit test suite as a CI gate. This also helps keep build times manageable as high level tests tend to be slower. However, it means it does become possible for code that breaks the build to be merged, so extra vigilance is needed for monitoring the integration test results.
+- история запусков (https://labs.spotify.com/2019/11/18/test-flakiness-methods-for-identifying-and-dealing-with-flaky-tests/)
+- собирать покрытие кода ([DeFlaker](https://www.deflaker.org/get-rid-of-your-flakes/)) и сравнивать покрытие между запусками теста
+- после изменений теста запускать его N раз и считать `Flakiness % = #failed runs / #total runs`
+- считать Flakiness % для регулярных запусков тестов
+
+
 ### Google
 
 - [Chromium Flakiness Dashboard HOWTO](https://www.chromium.org/developers/testing/flakiness-dashboard)
