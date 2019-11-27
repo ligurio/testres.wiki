@@ -14,11 +14,11 @@
 - Ranorex
 - [TAPOUT](https://rubyworks.github.io/tapout/) - [TAP Y J Specification](https://github.com/rubyworks/tapout/wiki/TAP-Y-J-Specification)
 - [Universal test output](https://github.com/universal-test-output)
-- XML
+- XML-based
   - [GTester XML Format](https://wiki.gnome.org/Projects/GLib/GTester) ([convert to JUnit](http://www.unethicalblogger.com/2009/06/18/using-glibs-gtester-results-in-hudson.html))
-- YAML
+- YAML-based
   - [Taskotron](https://pagure.io/taskotron/resultyaml/tree/master)
-- JSON:
+- JSON-based
   - Chromium [The JSON Test Results Format](https://chromium.googlesource.com/chromium/src/+/master/docs/testing/json_test_results_format.md)
   - CMake [`ctest`](https://cmake.org/cmake/help/latest/manual/ctest.1.html#show-as-json-object-model) ([CUnit2Junit](https://github.com/zanata/zanata-tests/blob/master/scripts/CTest2JUnit.xsl))
   - Go [`go test`](https://github.com/golang/proposal/blob/master/design/2981-go-test-json.md) (JSON)
