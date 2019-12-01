@@ -7,6 +7,7 @@
 - Microsoft Test (.TRX)
   - https://github.com/avinash8526/Murgi
   - https://github.com/bmancini55/node-trx
+  - https://github.com/gfoidl/trx2junit/tree/master/schemas
 - HP QuickTest Professional
 - IBM Rational Functional Tester
 - Gallio Test Report
