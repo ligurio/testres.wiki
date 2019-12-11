@@ -64,3 +64,4 @@
   - Kubernetes https://k8s-testgrid.appspot.com/, https://storage.googleapis.com/k8s-gubernator/triage/index.html
   - QT https://testresults.qt.io
   - Canonical https://bileto.ubuntu.com/
+  - QUIC https://quic-tracker.info.ucl.ac.be/
