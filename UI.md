@@ -33,6 +33,7 @@
   - Linux Kernel
      - https://l4x.org/k/?byvernew
      - https://kernelci.org/
+     - [kisskb](http://kisskb.ellerman.id.au/kisskb/)
      - [syzkaller dashboard](https://syzkaller.appspot.com/upstream)
   - OpenBSD http://bluhm.genua.de/regress/results/regress.html
   - Piglit https://people.freedesktop.org/~nh/piglit/results/all/index.html
@@ -65,4 +66,5 @@
   - QT https://testresults.qt.io
   - Canonical https://bileto.ubuntu.com/
   - QUIC https://quic-tracker.info.ucl.ac.be/
-  - Wine https://test.winehq.org/data/
+  - Wine https://test.winehq.org/data/, https://testbot.winehq.org/
+  - WebGL https://www.khronos.org/registry/webgl/sdk/tests/webgl-conformance-tests.html
