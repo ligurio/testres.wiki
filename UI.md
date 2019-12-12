@@ -65,3 +65,4 @@
   - QT https://testresults.qt.io
   - Canonical https://bileto.ubuntu.com/
   - QUIC https://quic-tracker.info.ucl.ac.be/
+  - Wine https://test.winehq.org/data/
