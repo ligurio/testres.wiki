@@ -13,7 +13,6 @@
 
 **Research**
 - [Clustering](Clustering-Similar-Reports)
-- [Flaky tests detection](Flaky-tests-detection)
 - [Grammars of formats](Grammars-of-formats)
 - [UI](UI)
 - [Unsupported Formats](Unsupported-Formats)
