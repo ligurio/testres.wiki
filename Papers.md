@@ -17,6 +17,7 @@ visual analytics](http://fileadmin.cs.lth.se/cs/Personal/Emelie_Engstrom/Papers/
 - [SubUnit vs JUnit](http://www.tech-foo.net/making-the-most-of-subunit.html)  ```formats```
 - Software Engineering Radio [Episode 167: The History of JUnit and the Future of Testing with Kent Beck](http://www.se-radio.net/2010/09/episode-167-the-history-of-junit-and-the-future-of-testing-with-kent-beck/)  ```formats```
 - [What We Learned about Continuous Integration from Analyzing 2+ Million Travis Builds](https://blog.travis-ci.com/2016-07-28-what-we-learned-from-analyzing-2-million-travis-builds/)  ```formats```
+- [Linux kernel developers choose TAP format](https://lkml.org/lkml/2019/5/4/156) `formats`
 - "[Первую версию JUnit написали в самолете во время перелёта из Цюриха в Атланту в 1997 году](https://martinfowler.com/bliki/Xunit.html)"  ```formats```
 - [Time to revise the subunit protocol](https://rbtcollins.wordpress.com/2013/02/14/time-to-revise-the-subunit-protocol/)  ```formats```
 - [A comparison of TAP (Test Anything Protocol) and SubUnit](http://kinoshita.eti.br/2011/06/04/a-comparison-of-tap-test-anything-protocol-and-subunit/)  ```formats```
