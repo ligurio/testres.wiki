@@ -1,13 +1,8 @@
-- Allure ([XSD Schema](https://github.com/allure-framework/allure1/blob/master/allure-model/src/main/resources/allure.xsd))
 - TeamCity: [Specification](https://www.jetbrains.com/help/teamcity/build-script-interaction-with-teamcity.html)
   - [Samples](https://github.com/2tvenom/go-test-teamcity/tree/master/testdata/output)
   - https://github.com/ankurcha/cucumber_teamcity/
   - https://github.com/kevinrood/teamcity_formatter
 - [DejaGnu](https://www.gnu.org/software/dejagnu/manual/Summary-log-file.html#Summary-log-file)
-- Microsoft Test (.TRX)
-  - https://github.com/avinash8526/Murgi
-  - https://github.com/bmancini55/node-trx
-  - https://github.com/gfoidl/trx2junit/tree/master/schemas
 - HP QuickTest Professional
 - IBM Rational Functional Tester
 - Gallio Test Report
@@ -16,7 +11,13 @@
 - [TAPOUT](https://rubyworks.github.io/tapout/) - [TAP Y J Specification](https://github.com/rubyworks/tapout/wiki/TAP-Y-J-Specification)
 - [Universal test output](https://github.com/universal-test-output)
 - XML-based
+  - [SonarQube](https://docs.sonarqube.org/latest/analysis/generic-test/)
   - [GTester XML Format](https://wiki.gnome.org/Projects/GLib/GTester) ([convert to JUnit](http://www.unethicalblogger.com/2009/06/18/using-glibs-gtester-results-in-hudson.html))
+  - Allure ([XSD Schema](https://github.com/allure-framework/allure1/blob/master/allure-model/src/main/resources/allure.xsd))
+  - Microsoft Test (.TRX)
+    - https://github.com/avinash8526/Murgi
+    - https://github.com/bmancini55/node-trx
+    - https://github.com/gfoidl/trx2junit/tree/master/schemas
 - YAML-based
   - [Taskotron](https://pagure.io/taskotron/resultyaml/tree/master)
 - JSON-based
