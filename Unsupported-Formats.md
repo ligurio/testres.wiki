@@ -16,7 +16,6 @@
   - Allure ([XSD Schema](https://github.com/allure-framework/allure1/blob/master/allure-model/src/main/resources/allure.xsd))
   - Microsoft Test (.TRX)
     - https://github.com/avinash8526/Murgi
-    - https://github.com/bmancini55/node-trx
     - https://github.com/gfoidl/trx2junit/tree/master/schemas
 - YAML-based
   - [Taskotron](https://pagure.io/taskotron/resultyaml/tree/master)
