@@ -14,6 +14,7 @@
   - [SonarQube](https://docs.sonarqube.org/latest/analysis/generic-test/)
   - [GTester XML Format](https://wiki.gnome.org/Projects/GLib/GTester) ([convert to JUnit](http://www.unethicalblogger.com/2009/06/18/using-glibs-gtester-results-in-hudson.html))
   - Allure ([XSD Schema](https://github.com/allure-framework/allure1/blob/master/allure-model/src/main/resources/allure.xsd))
+  - xUnit
   - Microsoft Test (.TRX)
     - https://github.com/avinash8526/Murgi
     - https://github.com/gfoidl/trx2junit/tree/master/schemas
