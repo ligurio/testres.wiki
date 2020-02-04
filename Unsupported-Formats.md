@@ -24,6 +24,6 @@
   - [MozLog](https://firefox-source-docs.mozilla.org/mozbase/mozlog.html#data-format)
   - [Language Independent Test Format](https://github.com/Lothiraldan/litf)
   - Chromium [The JSON Test Results Format](https://chromium.googlesource.com/chromium/src/+/master/docs/testing/json_test_results_format.md)
-  - CMake [`ctest`](https://cmake.org/cmake/help/latest/manual/ctest.1.html#show-as-json-object-model) ([CUnit2Junit](https://github.com/zanata/zanata-tests/blob/master/scripts/CTest2JUnit.xsl))
+  - CMake [`ctest`](https://cmake.org/cmake/help/latest/manual/ctest.1.html#show-as-json-object-model) (also [TAP13](https://gitlab.kitware.com/cmake/cmake/merge_requests/3661#note_617780))
   - Go [`go test`](https://github.com/golang/proposal/blob/master/design/2981-go-test-json.md) (JSON)
   - [KernelCI JSON schema](https://api.kernelci.org/schema-test-set.html)
