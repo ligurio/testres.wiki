@@ -11,6 +11,7 @@
 - [TAPOUT](https://rubyworks.github.io/tapout/) - [TAP Y J Specification](https://github.com/rubyworks/tapout/wiki/TAP-Y-J-Specification)
 - [Universal test output](https://github.com/universal-test-output)
 - XML-based
+  - [TestRail](http://docs.gurock.com/testrail-userguide/howto-import)
   - [SonarQube](https://docs.sonarqube.org/latest/analysis/generic-test/)
   - [GTester XML Format](https://wiki.gnome.org/Projects/GLib/GTester) ([convert to JUnit](http://www.unethicalblogger.com/2009/06/18/using-glibs-gtester-results-in-hudson.html))
   - Allure ([XSD Schema](https://github.com/allure-framework/allure1/blob/master/allure-model/src/main/resources/allure.xsd))
