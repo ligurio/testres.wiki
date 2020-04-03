@@ -51,6 +51,7 @@ Specification:
   - http://help.catchsoftware.com/display/ET/JUnit+Format
   - https://github.com/apache/maven-surefire/blob/master/maven-surefire-plugin/src/site/resources/xsd/surefire-test-report.xsd
   - https://xunit.github.io/docs/format-xml-v2.html
+  - https://github.com/bluebird75/luaunit/tree/master/junitxml
 
 Sample of output in JUnit format:
 
