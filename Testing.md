@@ -41,7 +41,7 @@ http://www.html-tidy.org/
 
 - Test data from real projects:
   - [Test data in tap4j](https://github.com/tupilabs/tap4j/tree/master/tap4j/src/test/resources/org/tap4j/consumer)
-  - test-results-samples.tgz
+  - https://github.com/ligurio/report-samples
 - Grammar-based generation of test data using [Hypothesis](https://hypothesis.readthedocs.io/en/latest/extras.html#hypothesis-lark):
   - https://github.com/ligurio/grammars/blob/master/testanything.lark
   - https://github.com/ligurio/grammars/blob/master/subunit_v1.lark
