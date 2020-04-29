@@ -22,7 +22,15 @@ exec src/testres -s $PWD/samples/
 
 ### OpenBSD httpd
 
-- Config: ```httpd.conf```
-
+- Start the httpd(8) and slowcgi(8) servers after configuring the related server section in httpd.conf(5). For example:
 ```
+ext_addr="0.0.0.0"
+
+server "reports.bronevichok.ru" {
+	listen on $ext_addr port 80
+	location "/cgi-bin/*" {
+		fastcgi
+		root ""
+	}
+}
 ```
