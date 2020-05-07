@@ -1,17 +1,22 @@
 ### TODO
 
-- поддержать поля из описания коммитов: `Tested-by`
-Так делает например [pacthew](https://github.com/patchew-project/patchew): `Recognize various statuses (picking up "Reviewed-by", "Tested-by", etc.) of the patch series from the patch email and replies.`
+- SubUnit v2 support: https://github.com/jwerle/libutf8
+- GIT backend:
+  - https://github.com/mhagger/git-test/blob/master/bin/git-test
+  - libgit2 https://libgit2.org/libgit2/#HEAD/group/note/git_note_foreach
+  - https://mirrors.edge.kernel.org/pub/software/scm/git/docs/user-manual.html#object-details
+  - git-notes(1) https://git-scm.com/docs/git-notes
+  - git: https://github.com/git/git
+  - поддержать поля из описания коммитов: `Tested-by`. Так делает например [patchew](https://github.com/patchew-project/patchew): `Recognize various statuses (picking up "Reviewed-by", "Tested-by", etc.) of the patch series from the patch email and replies.`
 - показывать 'transitions' - тесты с переходами в статусах: PASS -> FAIL, FAIL -> PASS etc
 - показывать время выполнения теста и медиану по предыдущим запускам
 - перейти на использование строк в парсерах, чтобы удобнее было фаззить
 - ML https://github.com/attractivechaos/kann
 - [`testres-contrib`](https://github.com/ligurio/snippets/tree/master/testres-contrib)
-- разделить код на `testres` и `testres.cgi`
+- ~~разделить код на `testres` и `testres.cgi`~~
 - интегрировать тесты
   - https://github.com/ligurio/grammars/blob/master/testanything.lark
   - https://github.com/ligurio/grammars/blob/master/subunit_v1.lark
-- utf8 https://github.com/jwerle/libutf8
 - документация:
   - добавить секцию про метрики ([slowest test](https://semaphoreci.com/blog/2015/11/20/semaphore-insights.html) and slowest_threshold, APFD, Average Time Execution, Mean Time to Diagnosis, total time spend, pass rate)
   - добавить секцию про графики (диаграмма "сгорания" тестов, график общего количества успешных и неуспешных тестов)
@@ -24,12 +29,6 @@
 - мини-графики https://github.com/zserge/metric
 - сортировка отчетов по дате
 - импортировать парсер SubUnit на yacc/lex
-- хранить результаты в git
-  - https://github.com/mhagger/git-test/blob/master/bin/git-test
-  - libgit2 https://libgit2.org/libgit2/#HEAD/group/note/git_note_foreach
-  - https://mirrors.edge.kernel.org/pub/software/scm/git/docs/user-manual.html#object-details
-  - git-notes(1) https://git-scm.com/docs/git-notes
-  - git: https://github.com/git/git
 - SVG favicon
 - color bar в scroll-bar (быстро находить упавшие тесты в длинном репорте)
 
