@@ -1,5 +1,3 @@
-### TODO
-
 - SubUnit v2 support: https://github.com/jwerle/libutf8
 - GIT backend:
   - https://github.com/mhagger/git-test/blob/master/bin/git-test
