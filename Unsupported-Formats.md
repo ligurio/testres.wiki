@@ -1,4 +1,5 @@
-- TeamCity: [Specification](https://www.jetbrains.com/help/teamcity/build-script-interaction-with-teamcity.html)
+- TeamCity CI:
+  - [Specification](https://www.jetbrains.com/help/teamcity/build-script-interaction-with-teamcity.html)
   - [Samples](https://github.com/2tvenom/go-test-teamcity/tree/master/testdata/output)
   - https://github.com/ankurcha/cucumber_teamcity/
   - https://github.com/kevinrood/teamcity_formatter
