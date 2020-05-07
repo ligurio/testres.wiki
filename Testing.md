@@ -39,9 +39,7 @@ http://www.html-tidy.org/
 
 ### Conformance Testing
 
-- Test data from real projects:
-  - [Test data in tap4j](https://github.com/tupilabs/tap4j/tree/master/tap4j/src/test/resources/org/tap4j/consumer)
-  - https://github.com/ligurio/report-samples
+- Test data from real projects: https://github.com/ligurio/report-samples
 - Grammar-based generation of test data using [Hypothesis](https://hypothesis.readthedocs.io/en/latest/extras.html#hypothesis-lark):
   - https://github.com/ligurio/grammars/blob/master/testanything.lark
   - https://github.com/ligurio/grammars/blob/master/subunit_v1.lark
