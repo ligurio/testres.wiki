@@ -31,3 +31,4 @@ Point `tesres` to a Git-directory with test results:
 - `code review` [google-git-notes-publisher-plugin](https://github.com/jenkinsci/google-git-notes-publisher-plugin)
 - ~~[GitHub](https://github.blog/2010-08-25-git-notes-display/)~~ - show notes
 - [Gitea 1.9.0+](https://blog.gitea.io/2019/07/gitea-1.9.0-is-released/) - show notes
+- See also: [kit: Kernel Improved Toolkit](https://github.com/dvyukov/kit)
