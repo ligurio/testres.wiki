@@ -1,4 +1,4 @@
-## Setting up as a filter in a Swish-e
+For full-text search one can setting up a `swish-e` with `testres` as a filter.
 
 ELK (ElasticSearch, LogStash, Kibana) is a popular stack of applications for log analyzing. But for personal use it is huge. As an alternative it is more convenient to use more lightweight like [```elsa```](https://github.com/mcholste/elsa) based on Sphinx or [Swish-e](https://www.esa.org/tiee/search/html/install.html). Both applications parse documents and store index in database. But by default only text formats are supported. We can extent support for binary test report formats (like ```SubUnit v2```) with using ```testres```.
 
@@ -42,3 +42,9 @@ $
 $ thttpd -D -C thttpd.conf
 $ curl -I http://127.0.0.1:8080/swish.cgi
 ```
+
+### See also:
+
+- https://github.com/meilisearch/MeiliSearch
+- https://github.com/tantivy-search/tantivy
+- https://github.com/toshi-search/Toshi
