@@ -45,6 +45,13 @@ Point `tesres` to a Git-directory with test results:
 
 `$ testres -s GIT_DIRECTORY`
 
+With `git test` one can easily setup `pure man` continuous integration system.
+- setup `git test` on a remote machine
+- clone target Git repository to a remote machine
+- setup pull and run `git test` and push for a repository using `cron(8)` with desired time slots
+- [limit permissions](https://stackoverflow.com/questions/38864405/how-to-restrict-access-to-master-branch-on-git) for a user that will run push to a remote repository
+- test results can be viewed locally with `git test results` or with web interface using `testres.cgi`
+
 ## Who else supports GIT as a storage
 
 - `test results` [git-testres](https://github.com/ligurio/testres)
