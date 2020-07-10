@@ -41,10 +41,6 @@ Marked tree d5de104492d97cb10666348bf2256eff8af5602b^{tree} to be good
 ALL TESTS SUCCESSFUL
 ```
 
-Point `tesres` to a Git-directory with test results:
-
-`$ testres -s GIT_DIRECTORY`
-
 With `git test` one can easily setup `pure man` continuous integration system.
 - setup `git test` on a remote machine
 - clone target Git repository to a remote machine
