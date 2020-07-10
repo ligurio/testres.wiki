@@ -19,6 +19,28 @@ By default, `git test run` tests `HEAD`:
 
 `$ git test run`
 
+One can even run tests for a range of commits:
+
+```
+git test run --retest bdcd9e8448bfd00bb61cfbe962f1cb492bdf881c d5de104492d97cb10666348bf2256eff8af5602b
+
+Using test default; command: echo PASS
+bdcd9e8448bfd00bb61cfbe962f1cb492bdf881c^{tree} known-good
+Tree bdcd9e8^{tree} is already known to be good.
+
+commit d5de104492d97cb10666348bf2256eff8af5602b (HEAD)
+Author: Sergey Bronnikov <estetus@gmail.com>
+Date:   Fri Jul 10 16:41:48 2020 +0300
+
+    make: merge phony targets and introduce install target
+
+PASS
+d5de104492d97cb10666348bf2256eff8af5602b^{tree} good
+Marked tree d5de104492d97cb10666348bf2256eff8af5602b^{tree} to be good
+
+ALL TESTS SUCCESSFUL
+```
+
 Point `tesres` to a Git-directory with test results:
 
 `$ testres -s GIT_DIRECTORY`
