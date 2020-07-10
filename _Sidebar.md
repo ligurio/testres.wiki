@@ -3,7 +3,7 @@
 **User Guide**
 - [Introduction](Introduction)
 - [Setting up as a CGI application](Setting-up-as-a-CGI-application)
-- [Full text search with software test results](Setting-up-as-a-filter-in-a-Swish-e)
+- [Full text search with software test results](Full-text-search-with-software-test-results)
 - [Using GIT as a storage](Using-GIT-as-a-storage)
 - [Everything you need to know about software testing report formats](Everything-you-need-to-know-about-software-testing-report-formats)
 - [Search query language](Search-query-language)
