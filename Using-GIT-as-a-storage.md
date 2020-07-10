@@ -6,8 +6,10 @@
 
 First install `git test`:
 
-`git clone https://github.com/ligurio/git-test && cd git-test && make install`
-`git config --global alias.test '!git-test'`
+```
+$ git clone https://github.com/ligurio/git-test && cd git-test && make install`
+$ git config --global alias.test '!git-test'
+```
 
 Then define the test that you would like to run; for example,
 
