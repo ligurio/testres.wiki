@@ -52,6 +52,7 @@ With `git test` one can easily setup `pure man` continuous integration system.
 
 ## Who else supports GIT as a storage
 
+- `test results and signatures` [cgit](https://git.zx2c4.com/cgit/tree/cgitrc.5.txt)
 - `test results` [git-testres](https://github.com/ligurio/testres)
 - `test results` [git-test](https://github.com/mhagger/git-test)
 - `bug tracking` [git-bug](https://github.com/MichaelMure/git-bug)
@@ -61,6 +62,6 @@ With `git test` one can easily setup `pure man` continuous integration system.
 - `code review` [git-appraise-web](https://github.com/google/git-appraise-web)
 - `code review` [git-appraise-eclipse](https://github.com/google/git-appraise-eclipse)
 - `code review` [google-git-notes-publisher-plugin](https://github.com/jenkinsci/google-git-notes-publisher-plugin)
-- ~~[GitHub](https://github.blog/2010-08-25-git-notes-display/)~~ - show notes
 - [Gitea 1.9.0+](https://blog.gitea.io/2019/07/gitea-1.9.0-is-released/) - show notes
+- ~~[GitHub](https://github.blog/2010-08-25-git-notes-display/)~~ - show notes
 - See also: [kit: Kernel Improved Toolkit](https://github.com/dvyukov/kit)
