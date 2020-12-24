@@ -52,16 +52,28 @@ With `git test` one can easily setup `pure man` continuous integration system.
 
 ## Who else supports GIT as a storage
 
-- `test results and signatures` [cgit](https://git.zx2c4.com/cgit/tree/cgitrc.5.txt)
-- `test results` [git-testres](https://github.com/ligurio/testres)
-- `test results` [git-test](https://github.com/mhagger/git-test)
-- `bug tracking` [git-bug](https://github.com/MichaelMure/git-bug)
-- `code review` [Gerrit](https://gerrit.googlesource.com/plugins/reviewnotes/%2B/master/src/main/resources/Documentation/refs-notes-review.md) - the code review data is stored in git-notes.
-- `code review` [git-appraise](https://github.com/google/git-appraise) - the code review data is stored in [git-notes](https://git-scm.com/docs/git-notes) ([schema](https://github.com/google/git-appraise/tree/master/schema))
-- `continuous integration` https://lore.kernel.org/workflows/CACT4Y+YSC5zkJNy2U7YyZM_FV2XO1aFQDjoUgm5ifAUNxvYu9g@mail.gmail.com/T/#u
-- `code review` [git-appraise-web](https://github.com/google/git-appraise-web)
-- `code review` [git-appraise-eclipse](https://github.com/google/git-appraise-eclipse)
-- `code review` [google-git-notes-publisher-plugin](https://github.com/jenkinsci/google-git-notes-publisher-plugin)
-- [Gitea 1.9.0+](https://blog.gitea.io/2019/07/gitea-1.9.0-is-released/) - show notes
-- ~~[GitHub](https://github.blog/2010-08-25-git-notes-display/)~~ - show notes
-- See also: [kit: Kernel Improved Toolkit](https://github.com/dvyukov/kit)
+### Support raw notes
+
+- [cgit](https://git.zx2c4.com/cgit/tree/cgitrc.5.txt)
+- [Gitea 1.9.0+](https://blog.gitea.io/2019/07/gitea-1.9.0-is-released/)
+- [kit: Kernel Improved Toolkit](https://github.com/dvyukov/kit)
+- [GitHub](https://github.blog/2010-08-25-git-notes-display/) (support has been removed)
+
+### Continuous integration and testing
+
+- [git-testres](https://github.com/ligurio/testres)
+- [git-test](https://github.com/mhagger/git-test)
+- https://lore.kernel.org/workflows/CACT4Y+YSC5zkJNy2U7YyZM_FV2XO1aFQDjoUgm5ifAUNxvYu9g@mail.gmail.com/T/#u
+- [Jenkins CI](https://plugins.jenkins.io/git-notes/)
+- [google-git-notes-publisher-plugin](https://github.com/jenkinsci/google-git-notes-publisher-plugin)
+
+### Bug tracking
+
+- [git-bug](https://github.com/MichaelMure/git-bug)
+
+### Code review
+
+- [Gerrit](https://gerrit.googlesource.com/plugins/reviewnotes/%2B/master/src/main/resources/Documentation/refs-notes-review.md) - the code review data is stored in git-notes.
+- [git-appraise](https://github.com/google/git-appraise) - the code review data is stored in [git-notes](https://git-scm.com/docs/git-notes) ([schema](https://github.com/google/git-appraise/tree/master/schema))
+- [git-appraise-web](https://github.com/google/git-appraise-web)
+- [git-appraise-eclipse](https://github.com/google/git-appraise-eclipse)
