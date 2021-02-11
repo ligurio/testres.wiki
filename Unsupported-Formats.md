@@ -29,3 +29,4 @@
   - CMake [`ctest`](https://cmake.org/cmake/help/latest/manual/ctest.1.html#show-as-json-object-model) (also [TAP13](https://gitlab.kitware.com/cmake/cmake/merge_requests/3661#note_617780))
   - Go [`go test`](https://github.com/golang/proposal/blob/master/design/2981-go-test-json.md) (JSON)
   - [KernelCI JSON schema](https://api.kernelci.org/schema-test-set.html)
+- [Common Reporter Interface (CRI) for JavaScript testing frameworks](https://github.com/js-reporters/js-reporters)
