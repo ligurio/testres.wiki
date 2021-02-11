@@ -17,7 +17,6 @@
 - [Clustering](Clustering-Similar-Reports)
 - [Grammars of formats](Grammars-of-formats)
 - [UI](UI)
-- [Unsupported Formats](Unsupported-Formats)
 
 **Background Reading**
 - [Papers](Papers)
