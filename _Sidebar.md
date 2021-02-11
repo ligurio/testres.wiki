@@ -15,7 +15,6 @@
 
 **Research**
 - [Clustering](Clustering-Similar-Reports)
-- [Grammars of formats](Grammars-of-formats)
 - [UI](UI)
 
 **Background Reading**
