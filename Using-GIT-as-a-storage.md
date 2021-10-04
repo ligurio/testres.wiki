@@ -61,6 +61,7 @@ With `git test` one can easily setup `pure man` continuous integration system.
 
 ### Continuous integration and testing
 
+- [cgit](https://git.zx2c4.com/cgit/tree/cgitrc.5.txt) supports test results saved to Git notes (patch pending).
 - [git-testres](https://github.com/ligurio/testres)
 - [git-test](https://github.com/mhagger/git-test)
 - https://lore.kernel.org/workflows/CACT4Y+YSC5zkJNy2U7YyZM_FV2XO1aFQDjoUgm5ifAUNxvYu9g@mail.gmail.com/T/#u
