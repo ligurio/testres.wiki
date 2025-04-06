@@ -71,6 +71,7 @@ With `git test` one can easily setup `pure man` continuous integration system.
 ### Bug tracking
 
 - [git-bug](https://github.com/MichaelMure/git-bug)
+- [git-dit](https://github.com/neithernut/git-dit)
 
 ### Code review
 
